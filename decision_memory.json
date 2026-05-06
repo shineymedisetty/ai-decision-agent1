@@ -1,0 +1,66 @@
+[
+  {
+    "problem": "Should I focus on DSA or take a 3-month internship? I have limited time and placements are coming.",
+    "recommendation": "dsa",
+    "confidence": 50,
+    "analysis": {
+      "dsa": {
+        "pros": [],
+        "cons": [],
+        "score": 0
+      }
+    }
+  },
+  {
+    "problem": "DSA vs Internship",
+    "recommendation": "dsa",
+    "confidence": 90,
+    "analysis": {
+      "dsa": {
+        "pros": [
+          "General advantage of dsa",
+          "General advantage of dsa",
+          "General advantage of dsa"
+        ],
+        "cons": [
+          "Possible drawback of dsa",
+          "Possible drawback of dsa",
+          "Possible drawback of dsa"
+        ],
+        "scores": {
+          "career impact": 5,
+          "time efficiency": 5,
+          "skill growth": 5,
+          "risk": 5
+        },
+        "total": 20
+      },
+      "Not choosing dsa": {
+        "pros": [
+          "General advantage of Not choosing dsa",
+          "General advantage of Not choosing dsa",
+          "General advantage of Not choosing dsa"
+        ],
+        "cons": [
+          "Possible drawback of Not choosing dsa",
+          "Possible drawback of Not choosing dsa",
+          "Possible drawback of Not choosing dsa"
+        ],
+        "scores": {
+          "career impact": 5,
+          "time efficiency": 5,
+          "skill growth": 5,
+          "risk": 5
+        },
+        "total": 20
+      }
+    },
+    "action_plan": [
+      "- Step 1: Define the exact scope of dsa clearly.",
+      "- Step 2: List resources you\u2019ll need (time, money, people, tools).",
+      "- Step 3: Identify potential risks and prepare mitigation strategies.",
+      "- Step 4: Break the decision into smaller milestones with deadlines.",
+      "- Step 5: Review progress regularly and adjust if needed."
+    ]
+  }
+]
